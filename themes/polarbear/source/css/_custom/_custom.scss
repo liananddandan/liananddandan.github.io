@@ -71,11 +71,3 @@
   min-height: 560px;                    /* 兜底：首屏别太矮 */
   overflow: visible !important;         /* 某些主题会给 iframe 也设滚动，去掉 */
 }
-
-.page-guestbook .guestbook-frame {
-  display: block;
-  width: 100%;
-  height: 80vh;
-  min-height: 620px;
-  border: 0;
-}

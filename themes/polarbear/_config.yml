@@ -19,7 +19,7 @@ rss: default
 menu:
   Archives: /archives
   About: /about
-  Guestbook: /guestbook/
+  # Guestbook: /guestbook
   Journal: /journal
 
 # ===========================================
